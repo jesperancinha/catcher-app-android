@@ -17,7 +17,7 @@ coverage:
 	./gradlew clean build test jacocoTestReport
 	./gradlew -i
 dependencies:
-	./gradlew androidDependencies
+	./gradlew :app:dependencies
 lint:
 	./gradlew lint test
 local-pipeline: dependencies lint b
