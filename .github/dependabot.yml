@@ -1,10 +1,16 @@
 version: 2
 updates:
   - package-ecosystem: "gradle"
-    directory: "/"
+    directories:
+      - "/"
+      - "/app"
     schedule:
       interval: "yearly"
     groups:
+      gradle-wrapper:
+        patterns:
+          - "gradle-wrapper"
+        group-by: dependency-name
       mockito:
         patterns:
           - "mockito"
