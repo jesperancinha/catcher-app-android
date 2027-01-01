@@ -30,7 +30,7 @@ android {
     }
     buildTypes {
         release {
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.txt'
         }
     }
 }
@@ -54,6 +54,7 @@ dependencies {
     implementation 'androidx.appcompat:appcompat:1.8.0'
     implementation 'org.jesperancinha.itf:itf-chartizate-api:5.0.1'
     implementation 'com.android.support:multidex:1.0.3'
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:2.2.10')
     testImplementation(platform('org.junit:junit-bom:6.0.2'))
     testImplementation('org.junit.jupiter:junit-jupiter-api')
     testImplementation 'org.junit.jupiter:junit-jupiter-engine'
